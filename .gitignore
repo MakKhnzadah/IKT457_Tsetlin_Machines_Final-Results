@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset and cache
+data/
+dataset/
+20_newsgroups/
+20news-bydate/
+scikit_learn_data/
+.cache/
+
+# Large model files
+*.pkl
+*.joblib
+*.npz
+*.ckpt
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Operating system
+.DS_Store
+Thumbs.db

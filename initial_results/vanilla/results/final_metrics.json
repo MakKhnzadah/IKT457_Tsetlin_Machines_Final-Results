@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "accuracy": 0.52325,
+    "precision": 0.5266170578133944,
+    "recall": 0.46,
+    "f1": 0.49105951427808914
+  },
+  "clause_inspection": {
+    "available": true,
+    "package": "PyHierarchicalTsetlinMachineCUDA",
+    "hierarchy_structure": [
+      {
+        "group": "AND_GROUP",
+        "size": 2000
+      },
+      {
+        "group": "AND_GROUP",
+        "size": 1
+      }
+    ],
+    "negated_literals_enabled": false,
+    "note": "The hierarchy follows the assignment's MultiConceptDemo.py vanilla-TM setup."
+  }
+}
