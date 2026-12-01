@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated experiment outputs
+results/**/*.csv
+results/**/*.json
+results/**/*.pkl
+visualizations/**/*.png
+visualizations/**/*.pdf
