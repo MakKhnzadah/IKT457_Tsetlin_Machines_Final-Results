@@ -1,0 +1,148 @@
+{
+  "config": {
+    "model": "hierarchical",
+    "remove": [
+      "headers",
+      "footers",
+      "quotes"
+    ],
+    "vocabulary_size": 2000,
+    "min_df": 5,
+    "max_df": 0.5,
+    "min_words_per_document": 5,
+    "validation_fraction": 0.15,
+    "feature_blocks": [
+      "A",
+      "B",
+      "shared"
+    ],
+    "train_pairs": 20000,
+    "validation_pairs": 4000,
+    "test_pairs": 4000,
+    "pair_seed": 42,
+    "clauses": 1000,
+    "T": 1000,
+    "s": 1.0,
+    "alternatives": 3,
+    "append_negated": true,
+    "epochs": 10,
+    "batch_size": 2000,
+    "train_eval_pairs": 4000
+  },
+  "seed": 1,
+  "dataset": {
+    "fingerprint": "383c89abf35acd441aae5f884b0a55c98568a730112966e4465b08e42c422035",
+    "vocabulary_size": 2000,
+    "documents": {
+      "train": 8671,
+      "validation": 1526,
+      "test": 6734
+    },
+    "pairs": {
+      "train": 20000,
+      "validation": 4000,
+      "test": 4000
+    },
+    "positive_fraction": {
+      "train": 0.5,
+      "validation": 0.5,
+      "test": 0.5
+    },
+    "mean_words_per_document": {
+      "train": 36.40491292815131,
+      "validation": 35.83093053735256,
+      "test": 34.950994950994954
+    }
+  },
+  "best_validation_epoch": 5,
+  "best_validation_accuracy": 0.58825,
+  "threshold": -231.0,
+  "validation": {
+    "accuracy": 0.58825,
+    "precision": 0.5898218829516539,
+    "recall": 0.5795,
+    "specificity": 0.597,
+    "f1": 0.5846153846153846,
+    "tp": 1159,
+    "tn": 1194,
+    "fp": 806,
+    "fn": 841
+  },
+  "test": {
+    "accuracy": 0.58175,
+    "precision": 0.5852895148669797,
+    "recall": 0.561,
+    "specificity": 0.6025,
+    "f1": 0.5728874138371204,
+    "tp": 1122,
+    "tn": 1205,
+    "fp": 795,
+    "fn": 878
+  },
+  "test_threshold0": {
+    "accuracy": 0.551,
+    "precision": 0.6053719008264463,
+    "recall": 0.293,
+    "specificity": 0.809,
+    "f1": 0.3948787061994609,
+    "tp": 586,
+    "tn": 1618,
+    "fp": 382,
+    "fn": 1414
+  },
+  "train": {
+    "accuracy": 0.712,
+    "precision": 0.7138381201044386,
+    "recall": 0.693556570268899,
+    "specificity": 0.7299162148841793,
+    "f1": 0.7035512094698919,
+    "tp": 1367,
+    "tn": 1481,
+    "fp": 548,
+    "fn": 604
+  },
+  "last10_mean_validation_accuracy": 0.56565,
+  "last10_std_validation_accuracy": 0.017411275082543493,
+  "runtime": {
+    "total_s": 178.0,
+    "mean_train_epoch_s": 14.774000000000001,
+    "python": "3.13.3",
+    "finished": "2026-12-02T12:01:42+00:00"
+  },
+  "interpretability": {
+    "clauses": 1000,
+    "active_clauses": 985,
+    "constant_clauses": 15,
+    "inactive_clauses": 0,
+    "impossible_clauses": 0,
+    "impossible_leaves": 0,
+    "never_true_leaves": 0,
+    "mean_effective_positive_literals_active": 0.0010152284263959391,
+    "mean_effective_negated_literals_active": 5576.760406091371,
+    "median_effective_literals_active": 5930.0,
+    "active_clauses_with_positive_literals": 1,
+    "effective_literals_by_block": {
+      "A": {
+        "positive": 0,
+        "negated": 45219
+      },
+      "B": {
+        "positive": 1,
+        "negated": 56331
+      },
+      "shared": {
+        "positive": 0,
+        "negated": 5391559
+      }
+    },
+    "always_firing_clauses": 15,
+    "never_firing_clauses": 0,
+    "discriminative_clauses": 468,
+    "mean_discrimination": 0.015537499999999997,
+    "max_discrimination": 0.18450000000000005,
+    "discrimination_share_top50": 0.1200617520045062,
+    "mean_firing_clauses_per_test_pair": 598.7385,
+    "mean_supporting_clauses_per_prediction": 300.96175,
+    "mean_literals_in_supporting_clauses": 1655338.417
+  }
+}

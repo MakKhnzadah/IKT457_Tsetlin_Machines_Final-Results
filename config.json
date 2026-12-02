@@ -1,0 +1,29 @@
+{
+  "remove": [
+    "headers",
+    "footers",
+    "quotes"
+  ],
+  "vocabulary_size": 2000,
+  "min_df": 5,
+  "max_df": 0.5,
+  "min_words_per_document": 5,
+  "validation_fraction": 0.15,
+  "feature_blocks": [
+    "A",
+    "B",
+    "shared"
+  ],
+  "train_pairs": 20000,
+  "validation_pairs": 4000,
+  "test_pairs": 4000,
+  "pair_seed": 42,
+  "clauses": 1000,
+  "T": 1000,
+  "s": 1.0,
+  "alternatives": 3,
+  "append_negated": true,
+  "epochs": 10,
+  "batch_size": 2000,
+  "train_eval_pairs": 4000
+}

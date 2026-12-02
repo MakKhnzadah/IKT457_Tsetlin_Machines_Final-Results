@@ -1,0 +1,482 @@
+[
+ {
+  "clause": 372,
+  "votes_for": "same",
+  "rank": 1,
+  "fire_rate_same": 0.565,
+  "fire_rate_different": 0.522,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 37,
+      "most_decisive": [
+       {
+        "word": "line",
+        "negated": true,
+        "violated_by": 0.04925
+       },
+       {
+        "word": "position",
+        "negated": true,
+        "violated_by": 0.02575
+       },
+       {
+        "word": "reasonable",
+        "negated": true,
+        "violated_by": 0.0185
+       },
+       {
+        "word": "room",
+        "negated": true,
+        "violated_by": 0.01675
+       },
+       {
+        "word": "connection",
+        "negated": true,
+        "violated_by": 0.01475
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 37,
+      "most_decisive": [
+       {
+        "word": "issues",
+        "negated": true,
+        "violated_by": 0.021
+       },
+       {
+        "word": "worse",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "claims",
+        "negated": true,
+        "violated_by": 0.01825
+       },
+       {
+        "word": "newsgroup",
+        "negated": true,
+        "violated_by": 0.01725
+       },
+       {
+        "word": "supply",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 22,
+      "most_decisive": [
+       {
+        "word": "didn",
+        "negated": true,
+        "violated_by": 0.00425
+       },
+       {
+        "word": "wrong",
+        "negated": true,
+        "violated_by": 0.00325
+       },
+       {
+        "word": "getting",
+        "negated": true,
+        "violated_by": 0.00275
+       },
+       {
+        "word": "end",
+        "negated": true,
+        "violated_by": 0.0025
+       },
+       {
+        "word": "posted",
+        "negated": true,
+        "violated_by": 0.00225
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 516,
+  "votes_for": "same",
+  "rank": 2,
+  "fire_rate_same": 0.545,
+  "fire_rate_different": 0.5055,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 65,
+      "most_decisive": [
+       {
+        "word": "times",
+        "negated": true,
+        "violated_by": 0.04825
+       },
+       {
+        "word": "position",
+        "negated": true,
+        "violated_by": 0.02575
+       },
+       {
+        "word": "difficult",
+        "negated": true,
+        "violated_by": 0.01975
+       },
+       {
+        "word": "jewish",
+        "negated": true,
+        "violated_by": 0.0185
+       },
+       {
+        "word": "illegal",
+        "negated": true,
+        "violated_by": 0.01475
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 37,
+      "most_decisive": [
+       {
+        "word": "later",
+        "negated": true,
+        "violated_by": 0.0355
+       },
+       {
+        "word": "dead",
+        "negated": true,
+        "violated_by": 0.03225
+       },
+       {
+        "word": "talk",
+        "negated": true,
+        "violated_by": 0.0245
+       },
+       {
+        "word": "sounds",
+        "negated": true,
+        "violated_by": 0.023
+       },
+       {
+        "word": "population",
+        "negated": true,
+        "violated_by": 0.02075
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 56,
+      "most_decisive": [
+       {
+        "word": "case",
+        "negated": true,
+        "violated_by": 0.005
+       },
+       {
+        "word": "looking",
+        "negated": true,
+        "violated_by": 0.00375
+       },
+       {
+        "word": "today",
+        "negated": true,
+        "violated_by": 0.0035
+       },
+       {
+        "word": "isn",
+        "negated": true,
+        "violated_by": 0.00325
+       },
+       {
+        "word": "called",
+        "negated": true,
+        "violated_by": 0.00275
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 961,
+  "votes_for": "different",
+  "rank": 1,
+  "fire_rate_same": 0.374,
+  "fire_rate_different": 0.5145,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 33,
+      "most_decisive": [
+       {
+        "word": "space",
+        "negated": true,
+        "violated_by": 0.038
+       },
+       {
+        "word": "version",
+        "negated": true,
+        "violated_by": 0.0305
+       },
+       {
+        "word": "difference",
+        "negated": true,
+        "violated_by": 0.02925
+       },
+       {
+        "word": "size",
+        "negated": true,
+        "violated_by": 0.028
+       },
+       {
+        "word": "research",
+        "negated": true,
+        "violated_by": 0.023
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 29,
+      "most_decisive": [
+       {
+        "word": "finally",
+        "negated": true,
+        "violated_by": 0.0275
+       },
+       {
+        "word": "screen",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "term",
+        "negated": true,
+        "violated_by": 0.01775
+       },
+       {
+        "word": "president",
+        "negated": true,
+        "violated_by": 0.0175
+       },
+       {
+        "word": "request",
+        "negated": true,
+        "violated_by": 0.01325
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1437,
+      "most_decisive": [
+       {
+        "word": "thanks",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       },
+       {
+        "word": "car",
+        "negated": true,
+        "violated_by": 0.00625
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 63,
+  "votes_for": "different",
+  "rank": 2,
+  "fire_rate_same": 0.3705,
+  "fire_rate_different": 0.5055,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 26,
+      "most_decisive": [
+       {
+        "word": "graphics",
+        "negated": true,
+        "violated_by": 0.0235
+       },
+       {
+        "word": "unfortunately",
+        "negated": true,
+        "violated_by": 0.0175
+       },
+       {
+        "word": "development",
+        "negated": true,
+        "violated_by": 0.01375
+       },
+       {
+        "word": "effects",
+        "negated": true,
+        "violated_by": 0.01175
+       },
+       {
+        "word": "save",
+        "negated": true,
+        "violated_by": 0.01175
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 43,
+      "most_decisive": [
+       {
+        "word": "state",
+        "negated": true,
+        "violated_by": 0.0495
+       },
+       {
+        "word": "short",
+        "negated": true,
+        "violated_by": 0.02425
+       },
+       {
+        "word": "drivers",
+        "negated": true,
+        "violated_by": 0.0225
+       },
+       {
+        "word": "test",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "training",
+        "negated": true,
+        "violated_by": 0.01725
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1664,
+      "most_decisive": [
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "doesn",
+        "negated": true,
+        "violated_by": 0.00925
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       },
+       {
+        "word": "car",
+        "negated": true,
+        "violated_by": 0.00625
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ }
+]

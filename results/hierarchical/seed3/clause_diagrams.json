@@ -1,0 +1,840 @@
+[
+ {
+  "clause": 212,
+  "votes_for": "same",
+  "rank": 1,
+  "fire_rate_same": 0.4625,
+  "fire_rate_different": 0.441,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 94,
+      "most_decisive": [
+       {
+        "word": "watch",
+        "negated": true,
+        "violated_by": 0.0225
+       },
+       {
+        "word": "generally",
+        "negated": true,
+        "violated_by": 0.0215
+       },
+       {
+        "word": "street",
+        "negated": true,
+        "violated_by": 0.02075
+       },
+       {
+        "word": "meant",
+        "negated": true,
+        "violated_by": 0.019
+       },
+       {
+        "word": "assuming",
+        "negated": true,
+        "violated_by": 0.01875
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 62,
+      "most_decisive": [
+       {
+        "word": "fax",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "addition",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "worked",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "mike",
+        "negated": true,
+        "violated_by": 0.01625
+       },
+       {
+        "word": "users",
+        "negated": true,
+        "violated_by": 0.01525
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 89,
+      "most_decisive": [
+       {
+        "word": "talking",
+        "negated": true,
+        "violated_by": 0.02975
+       },
+       {
+        "word": "reply",
+        "negated": true,
+        "violated_by": 0.026
+       },
+       {
+        "word": "land",
+        "negated": true,
+        "violated_by": 0.0235
+       },
+       {
+        "word": "fax",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "meant",
+        "negated": true,
+        "violated_by": 0.019
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 155,
+      "most_decisive": [
+       {
+        "word": "hell",
+        "negated": true,
+        "violated_by": 0.0285
+       },
+       {
+        "word": "complete",
+        "negated": true,
+        "violated_by": 0.023
+       },
+       {
+        "word": "wait",
+        "negated": true,
+        "violated_by": 0.02275
+       },
+       {
+        "word": "stand",
+        "negated": true,
+        "violated_by": 0.0225
+       },
+       {
+        "word": "greatly",
+        "negated": true,
+        "violated_by": 0.01975
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 157,
+      "most_decisive": [
+       {
+        "word": "country",
+        "negated": true,
+        "violated_by": 0.03875
+       },
+       {
+        "word": "involved",
+        "negated": true,
+        "violated_by": 0.0305
+       },
+       {
+        "word": "hell",
+        "negated": true,
+        "violated_by": 0.0285
+       },
+       {
+        "word": "open",
+        "negated": true,
+        "violated_by": 0.0255
+       },
+       {
+        "word": "complete",
+        "negated": true,
+        "violated_by": 0.023
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 87,
+      "most_decisive": [
+       {
+        "word": "million",
+        "negated": true,
+        "violated_by": 0.02425
+       },
+       {
+        "word": "complete",
+        "negated": true,
+        "violated_by": 0.023
+       },
+       {
+        "word": "wait",
+        "negated": true,
+        "violated_by": 0.02275
+       },
+       {
+        "word": "stand",
+        "negated": true,
+        "violated_by": 0.0225
+       },
+       {
+        "word": "political",
+        "negated": true,
+        "violated_by": 0.022
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1852,
+      "most_decisive": [
+       {
+        "word": "know",
+        "negated": true,
+        "violated_by": 0.055
+       },
+       {
+        "word": "just",
+        "negated": true,
+        "violated_by": 0.0545
+       },
+       {
+        "word": "think",
+        "negated": true,
+        "violated_by": 0.03
+       },
+       {
+        "word": "good",
+        "negated": true,
+        "violated_by": 0.021
+       },
+       {
+        "word": "new",
+        "negated": true,
+        "violated_by": 0.017
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 4,
+      "most_decisive": [
+       {
+        "word": "just",
+        "negated": true,
+        "violated_by": 0.0545
+       },
+       {
+        "word": "good",
+        "negated": true,
+        "violated_by": 0.021
+       },
+       {
+        "word": "right",
+        "negated": true,
+        "violated_by": 0.0155
+       },
+       {
+        "word": "course",
+        "negated": true,
+        "violated_by": 0.00525
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1895,
+      "most_decisive": [
+       {
+        "word": "just",
+        "negated": true,
+        "violated_by": 0.0545
+       },
+       {
+        "word": "good",
+        "negated": true,
+        "violated_by": 0.021
+       },
+       {
+        "word": "new",
+        "negated": true,
+        "violated_by": 0.017
+       },
+       {
+        "word": "way",
+        "negated": true,
+        "violated_by": 0.016
+       },
+       {
+        "word": "used",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 686,
+  "votes_for": "same",
+  "rank": 2,
+  "fire_rate_same": 0.6195,
+  "fire_rate_different": 0.611,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 4,
+      "most_decisive": [
+       {
+        "word": "high",
+        "negated": true,
+        "violated_by": 0.06375
+       },
+       {
+        "word": "come",
+        "negated": true,
+        "violated_by": 0.06
+       },
+       {
+        "word": "working",
+        "negated": true,
+        "violated_by": 0.03725
+       },
+       {
+        "word": "came",
+        "negated": true,
+        "violated_by": 0.03475
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 102,
+      "most_decisive": [
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.06225
+       },
+       {
+        "word": "non",
+        "negated": true,
+        "violated_by": 0.0495
+       },
+       {
+        "word": "including",
+        "negated": true,
+        "violated_by": 0.033
+       },
+       {
+        "word": "usually",
+        "negated": true,
+        "violated_by": 0.0325
+       },
+       {
+        "word": "past",
+        "negated": true,
+        "violated_by": 0.03075
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 17,
+      "most_decisive": [
+       {
+        "word": "problems",
+        "negated": true,
+        "violated_by": 0.04575
+       },
+       {
+        "word": "today",
+        "negated": true,
+        "violated_by": 0.041
+       },
+       {
+        "word": "religion",
+        "negated": true,
+        "violated_by": 0.03875
+       },
+       {
+        "word": "correct",
+        "negated": true,
+        "violated_by": 0.03825
+       },
+       {
+        "word": "level",
+        "negated": true,
+        "violated_by": 0.02825
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 91,
+      "most_decisive": [
+       {
+        "word": "version",
+        "negated": true,
+        "violated_by": 0.0325
+       },
+       {
+        "word": "wanted",
+        "negated": true,
+        "violated_by": 0.03225
+       },
+       {
+        "word": "wait",
+        "negated": true,
+        "violated_by": 0.02275
+       },
+       {
+        "word": "included",
+        "negated": true,
+        "violated_by": 0.02225
+       },
+       {
+        "word": "belief",
+        "negated": true,
+        "violated_by": 0.02125
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 131,
+      "most_decisive": [
+       {
+        "word": "small",
+        "negated": true,
+        "violated_by": 0.0435
+       },
+       {
+        "word": "window",
+        "negated": true,
+        "violated_by": 0.02875
+       },
+       {
+        "word": "happen",
+        "negated": true,
+        "violated_by": 0.02725
+       },
+       {
+        "word": "needs",
+        "negated": true,
+        "violated_by": 0.02625
+       },
+       {
+        "word": "bought",
+        "negated": true,
+        "violated_by": 0.0255
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 85,
+      "most_decisive": [
+       {
+        "word": "price",
+        "negated": true,
+        "violated_by": 0.036
+       },
+       {
+        "word": "christians",
+        "negated": true,
+        "violated_by": 0.02975
+       },
+       {
+        "word": "phone",
+        "negated": true,
+        "violated_by": 0.027
+       },
+       {
+        "word": "asking",
+        "negated": true,
+        "violated_by": 0.0255
+       },
+       {
+        "word": "worked",
+        "negated": true,
+        "violated_by": 0.02325
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 325,
+      "most_decisive": [
+       {
+        "word": "know",
+        "negated": true,
+        "violated_by": 0.055
+       },
+       {
+        "word": "don",
+        "negated": true,
+        "violated_by": 0.0515
+       },
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.02125
+       },
+       {
+        "word": "thanks",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "used",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1938,
+      "most_decisive": [
+       {
+        "word": "don",
+        "negated": true,
+        "violated_by": 0.0515
+       },
+       {
+        "word": "people",
+        "negated": true,
+        "violated_by": 0.049
+       },
+       {
+        "word": "does",
+        "negated": true,
+        "violated_by": 0.03275
+       },
+       {
+        "word": "time",
+        "negated": true,
+        "violated_by": 0.027
+       },
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.02125
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 6,
+      "most_decisive": [
+       {
+        "word": "know",
+        "negated": true,
+        "violated_by": 0.055
+       },
+       {
+        "word": "time",
+        "negated": true,
+        "violated_by": 0.027
+       },
+       {
+        "word": "good",
+        "negated": true,
+        "violated_by": 0.021
+       },
+       {
+        "word": "did",
+        "negated": true,
+        "violated_by": 0.00975
+       },
+       {
+        "word": "far",
+        "negated": true,
+        "violated_by": 0.00475
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 673,
+  "votes_for": "different",
+  "rank": 1,
+  "fire_rate_same": 0.5015,
+  "fire_rate_different": 0.6885,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [],
+    "never_true_alternatives": 3
+   },
+   {
+    "block": "B",
+    "alternatives": [],
+    "never_true_alternatives": 3
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1985,
+      "most_decisive": [
+       {
+        "word": "time",
+        "negated": true,
+        "violated_by": 0.027
+       },
+       {
+        "word": "use",
+        "negated": true,
+        "violated_by": 0.02475
+       },
+       {
+        "word": "thanks",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "used",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1793,
+      "most_decisive": [
+       {
+        "word": "use",
+        "negated": true,
+        "violated_by": 0.02475
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "really",
+        "negated": true,
+        "violated_by": 0.0135
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1955,
+      "most_decisive": [
+       {
+        "word": "time",
+        "negated": true,
+        "violated_by": 0.027
+       },
+       {
+        "word": "use",
+        "negated": true,
+        "violated_by": 0.02475
+       },
+       {
+        "word": "thanks",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "used",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 853,
+  "votes_for": "different",
+  "rank": 2,
+  "fire_rate_same": 0.493,
+  "fire_rate_different": 0.676,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [],
+    "never_true_alternatives": 3
+   },
+   {
+    "block": "B",
+    "alternatives": [],
+    "never_true_alternatives": 3
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1841,
+      "most_decisive": [
+       {
+        "word": "does",
+        "negated": true,
+        "violated_by": 0.03275
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "way",
+        "negated": true,
+        "violated_by": 0.016
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1936,
+      "most_decisive": [
+       {
+        "word": "people",
+        "negated": true,
+        "violated_by": 0.049
+       },
+       {
+        "word": "does",
+        "negated": true,
+        "violated_by": 0.03275
+       },
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.02125
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       }
+      ]
+     },
+     {
+      "required": 0,
+      "forbidden": 1973,
+      "most_decisive": [
+       {
+        "word": "does",
+        "negated": true,
+        "violated_by": 0.03275
+       },
+       {
+        "word": "use",
+        "negated": true,
+        "violated_by": 0.02475
+       },
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.02125
+       },
+       {
+        "word": "say",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "way",
+        "negated": true,
+        "violated_by": 0.016
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ }
+]

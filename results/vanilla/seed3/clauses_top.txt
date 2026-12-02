@@ -1,0 +1,67 @@
+vanilla TM: clauses ranked by discrimination on validation pairs
+discrimination = polarity * (fire rate on same pairs - fire rate on different pairs)
+Always-true blocks are left out; alternatives never true in train/validation are only counted.
+
+=== Top 15 clauses voting for 'same category' ===
+Clause 288 (w=1, +0/-174 literals) fires on 51.2% same / 46.9% different pairs, discrimination 0.044
+    NOT{A:arab, A:aside, A:atheism, A:bible, A:blame, A:christianity, A:civil, A:death, ...(+166)}
+Clause 912 (w=1, +0/-135 literals) fires on 52.1% same / 48.2% different pairs, discrimination 0.039
+    NOT{A:abuse, A:acts, A:began, A:bits, A:cheap, A:claiming, A:closed, A:cold, ...(+127)}
+Clause 138 (w=1, +0/-111 literals) fires on 54.5% same / 50.7% different pairs, discrimination 0.038
+    NOT{A:arabs, A:atheist, A:central, A:civil, A:connected, A:considered, A:constitution, A:criminal, ...(+103)}
+Clause 570 (w=1, +0/-76 literals) fires on 55.1% same / 51.6% different pairs, discrimination 0.035
+    NOT{A:bush, A:cities, A:cold, A:comparison, A:crypto, A:described, A:enforcement, A:eye, ...(+68)}
+Clause 832 (w=1, +0/-196 literals) fires on 55.2% same / 51.8% different pairs, discrimination 0.034
+    NOT{A:absolute, A:activities, A:addresses, A:agent, A:apart, A:approach, A:argic, A:armenia, ...(+188)}
+Clause 820 (w=1, +0/-60 literals) fires on 61.5% same / 58.2% different pairs, discrimination 0.032
+    NOT{A:atheist, A:bike, A:bios, A:central, A:christian, A:cities, A:consistent, A:diamond, ...(+52)}
+Clause 802 (w=1, +0/-214 literals) fires on 50.5% same / 47.4% different pairs, discrimination 0.031
+    NOT{A:absolute, A:admit, A:agency, A:agents, A:algorithm, A:applies, A:arab, A:arabs, ...(+206)}
+Clause 198 (w=1, +0/-99 literals) fires on 55.8% same / 52.6% different pairs, discrimination 0.031
+    NOT{A:agents, A:algorithm, A:attack, A:certainly, A:comparison, A:crypto, A:drugs, A:effective, ...(+91)}
+Clause 558 (w=1, +0/-119 literals) fires on 51.3% same / 48.3% different pairs, discrimination 0.030
+    NOT{A:activities, A:approach, A:arab, A:arabs, A:aside, A:atheist, A:bay, A:biblical, ...(+111)}
+Clause 44 (w=1, +0/-59 literals) fires on 60.9% same / 57.9% different pairs, discrimination 0.030
+    NOT{A:addition, A:anti, A:areas, A:argic, A:armenians, A:attacks, A:causing, A:chip, ...(+51)}
+Clause 712 (w=1, +0/-194 literals) fires on 51.9% same / 49.0% different pairs, discrimination 0.029
+    NOT{A:activities, A:allowing, A:central, A:claiming, A:connected, A:convince, A:cross, A:crypto, ...(+186)}
+Clause 898 (w=1, +0/-349 literals) fires on 48.7% same / 45.9% different pairs, discrimination 0.028
+    NOT{A:agents, A:arabs, A:argic, A:armenia, A:armenian, A:armenians, A:atheist, A:bible, ...(+341)}
+Clause 274 (w=1, +0/-56 literals) fires on 52.4% same / 49.6% different pairs, discrimination 0.028
+    NOT{A:believed, A:bible, A:critical, A:crypto, A:escape, A:harder, A:impact, A:kids, ...(+48)}
+Clause 772 (w=1, +0/-93 literals) fires on 54.6% same / 51.8% different pairs, discrimination 0.028
+    NOT{A:acts, A:brian, A:claiming, A:cold, A:commands, A:committed, A:components, A:creation, ...(+85)}
+Clause 204 (w=1, +0/-113 literals) fires on 52.8% same / 50.1% different pairs, discrimination 0.027
+    NOT{A:active, A:agent, A:alive, A:arabs, A:areas, A:authority, A:central, A:christian, ...(+105)}
+
+=== Top 15 clauses voting for 'different category' ===
+Clause 151 (w=-1, +0/-1887 literals) fires on 34.5% same / 47.8% different pairs, discrimination 0.133
+    NOT{A:andrew, A:aspects, A:australia, A:backup, A:banks, A:battery, A:bigger, A:cache, ...(+1879)}
+Clause 665 (w=-1, +0/-1589 literals) fires on 39.0% same / 52.1% different pairs, discrimination 0.131
+    NOT{A:adding, A:angeles, A:audio, A:began, A:buying, A:chips, A:color, A:diamond, ...(+1581)}
+Clause 647 (w=-1, +0/-1551 literals) fires on 36.2% same / 49.3% different pairs, discrimination 0.131
+    NOT{A:advantage, A:berkeley, A:clean, A:colorado, A:dec, A:didn, A:differences, A:division, ...(+1543)}
+Clause 399 (w=-1, +0/-1719 literals) fires on 35.4% same / 48.0% different pairs, discrimination 0.127
+    NOT{A:advantage, A:afraid, A:agreed, A:animals, A:answered, A:building, A:carried, A:chris, ...(+1711)}
+Clause 279 (w=-1, +0/-1550 literals) fires on 38.6% same / 51.2% different pairs, discrimination 0.126
+    NOT{A:answered, A:automatically, A:begin, A:blame, A:clinton, A:collection, A:colors, A:compression, ...(+1542)}
+Clause 381 (w=-1, +0/-1756 literals) fires on 37.2% same / 49.8% different pairs, discrimination 0.126
+    NOT{A:angeles, A:answered, A:areas, A:backup, A:carrying, A:client, A:compared, A:disks, ...(+1748)}
+Clause 623 (w=-1, +0/-1619 literals) fires on 35.9% same / 48.4% different pairs, discrimination 0.125
+    NOT{A:accounts, A:actually, A:argue, A:armed, A:aspects, A:assumption, A:canada, A:chris, ...(+1611)}
+Clause 819 (w=-1, +0/-1811 literals) fires on 38.2% same / 50.6% different pairs, discrimination 0.124
+    NOT{A:aid, A:assumption, A:better, A:black, A:capabilities, A:career, A:dan, A:determined, ...(+1803)}
+Clause 283 (w=-1, +0/-1668 literals) fires on 36.3% same / 48.6% different pairs, discrimination 0.123
+    NOT{A:advantage, A:ahead, A:announced, A:answered, A:argue, A:aspects, A:automatically, A:better, ...(+1660)}
+Clause 957 (w=-1, +0/-1901 literals) fires on 34.7% same / 46.9% different pairs, discrimination 0.122
+    NOT{A:answers, A:argue, A:association, A:aware, A:basic, A:better, A:carried, A:chris, ...(+1893)}
+Clause 955 (w=-1, +0/-1885 literals) fires on 34.6% same / 46.9% different pairs, discrimination 0.122
+    NOT{A:advanced, A:answered, A:arguments, A:aspects, A:australia, A:automatically, A:avoid, A:banks, ...(+1877)}
+Clause 323 (w=-1, +0/-1741 literals) fires on 35.0% same / 47.2% different pairs, discrimination 0.122
+    NOT{A:automatic, A:citizens, A:crimes, A:distributed, A:ends, A:eventually, A:gif, A:grant, ...(+1733)}
+Clause 379 (w=-1, +0/-1570 literals) fires on 39.2% same / 51.3% different pairs, discrimination 0.121
+    NOT{A:berkeley, A:btw, A:colors, A:committee, A:cut, A:develop, A:english, A:escape, ...(+1562)}
+Clause 87 (w=-1, +0/-1683 literals) fires on 35.4% same / 47.5% different pairs, discrimination 0.121
+    NOT{A:accident, A:announced, A:aspects, A:attached, A:backup, A:brother, A:carried, A:changing, ...(+1675)}
+Clause 765 (w=-1, +0/-1811 literals) fires on 35.2% same / 47.3% different pairs, discrimination 0.121
+    NOT{A:agreed, A:angeles, A:applies, A:automatically, A:aware, A:budget, A:child, A:chris, ...(+1803)}

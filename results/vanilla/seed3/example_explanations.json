@@ -1,0 +1,142 @@
+[
+ {
+  "test_pair": 0,
+  "case": "correct same",
+  "target": 1,
+  "prediction": 1,
+  "score": 76.0,
+  "threshold": 39.0,
+  "supporting_clauses": [
+   {
+    "clause": 288,
+    "discrimination": 0.04399999999999993,
+    "expression": "NOT{A:arab, A:aside, A:atheism, A:bible, A:blame, A:christianity, A:civil, A:death, ...(+166)}"
+   },
+   {
+    "clause": 138,
+    "discrimination": 0.038000000000000034,
+    "expression": "NOT{A:arabs, A:atheist, A:central, A:civil, A:connected, A:considered, A:constitution, A:criminal, ...(+103)}"
+   },
+   {
+    "clause": 570,
+    "discrimination": 0.035499999999999976,
+    "expression": "NOT{A:bush, A:cities, A:cold, A:comparison, A:crypto, A:described, A:enforcement, A:eye, ...(+68)}"
+   },
+   {
+    "clause": 832,
+    "discrimination": 0.03400000000000003,
+    "expression": "NOT{A:absolute, A:activities, A:addresses, A:agent, A:apart, A:approach, A:argic, A:armenia, ...(+188)}"
+   },
+   {
+    "clause": 820,
+    "discrimination": 0.03200000000000003,
+    "expression": "NOT{A:atheist, A:bike, A:bios, A:central, A:christian, A:cities, A:consistent, A:diamond, ...(+52)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 5,
+  "case": "correct different",
+  "target": 0,
+  "prediction": 0,
+  "score": -11.0,
+  "threshold": 39.0,
+  "supporting_clauses": [
+   {
+    "clause": 151,
+    "discrimination": 0.1325,
+    "expression": "NOT{A:andrew, A:aspects, A:australia, A:backup, A:banks, A:battery, A:bigger, A:cache, ...(+1879)}"
+   },
+   {
+    "clause": 665,
+    "discrimination": 0.13149999999999995,
+    "expression": "NOT{A:adding, A:angeles, A:audio, A:began, A:buying, A:chips, A:color, A:diamond, ...(+1581)}"
+   },
+   {
+    "clause": 399,
+    "discrimination": 0.1265,
+    "expression": "NOT{A:advantage, A:afraid, A:agreed, A:animals, A:answered, A:building, A:carried, A:chris, ...(+1711)}"
+   },
+   {
+    "clause": 279,
+    "discrimination": 0.12649999999999995,
+    "expression": "NOT{A:answered, A:automatically, A:begin, A:blame, A:clinton, A:collection, A:colors, A:compression, ...(+1542)}"
+   },
+   {
+    "clause": 381,
+    "discrimination": 0.1255,
+    "expression": "NOT{A:angeles, A:answered, A:areas, A:backup, A:carrying, A:client, A:compared, A:disks, ...(+1748)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 1,
+  "case": "false same",
+  "target": 0,
+  "prediction": 1,
+  "score": 40.0,
+  "threshold": 39.0,
+  "supporting_clauses": [
+   {
+    "clause": 288,
+    "discrimination": 0.04399999999999993,
+    "expression": "NOT{A:arab, A:aside, A:atheism, A:bible, A:blame, A:christianity, A:civil, A:death, ...(+166)}"
+   },
+   {
+    "clause": 912,
+    "discrimination": 0.039000000000000035,
+    "expression": "NOT{A:abuse, A:acts, A:began, A:bits, A:cheap, A:claiming, A:closed, A:cold, ...(+127)}"
+   },
+   {
+    "clause": 138,
+    "discrimination": 0.038000000000000034,
+    "expression": "NOT{A:arabs, A:atheist, A:central, A:civil, A:connected, A:considered, A:constitution, A:criminal, ...(+103)}"
+   },
+   {
+    "clause": 570,
+    "discrimination": 0.035499999999999976,
+    "expression": "NOT{A:bush, A:cities, A:cold, A:comparison, A:crypto, A:described, A:enforcement, A:eye, ...(+68)}"
+   },
+   {
+    "clause": 820,
+    "discrimination": 0.03200000000000003,
+    "expression": "NOT{A:atheist, A:bike, A:bios, A:central, A:christian, A:cities, A:consistent, A:diamond, ...(+52)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 2,
+  "case": "false different",
+  "target": 1,
+  "prediction": 0,
+  "score": 38.0,
+  "threshold": 39.0,
+  "supporting_clauses": [
+   {
+    "clause": 647,
+    "discrimination": 0.1305,
+    "expression": "NOT{A:advantage, A:berkeley, A:clean, A:colorado, A:dec, A:didn, A:differences, A:division, ...(+1543)}"
+   },
+   {
+    "clause": 399,
+    "discrimination": 0.1265,
+    "expression": "NOT{A:advantage, A:afraid, A:agreed, A:animals, A:answered, A:building, A:carried, A:chris, ...(+1711)}"
+   },
+   {
+    "clause": 279,
+    "discrimination": 0.12649999999999995,
+    "expression": "NOT{A:answered, A:automatically, A:begin, A:blame, A:clinton, A:collection, A:colors, A:compression, ...(+1542)}"
+   },
+   {
+    "clause": 381,
+    "discrimination": 0.1255,
+    "expression": "NOT{A:angeles, A:answered, A:areas, A:backup, A:carrying, A:client, A:compared, A:disks, ...(+1748)}"
+   },
+   {
+    "clause": 623,
+    "discrimination": 0.125,
+    "expression": "NOT{A:accounts, A:actually, A:argue, A:armed, A:aspects, A:assumption, A:canada, A:chris, ...(+1611)}"
+   }
+  ]
+ }
+]

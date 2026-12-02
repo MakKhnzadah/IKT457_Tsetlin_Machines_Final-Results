@@ -1,0 +1,457 @@
+[
+ {
+  "clause": 740,
+  "votes_for": "same",
+  "rank": 1,
+  "fire_rate_same": 0.5805,
+  "fire_rate_different": 0.5405,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 31,
+      "most_decisive": [
+       {
+        "word": "guns",
+        "negated": true,
+        "violated_by": 0.019
+       },
+       {
+        "word": "truth",
+        "negated": true,
+        "violated_by": 0.018
+       },
+       {
+        "word": "produce",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "natural",
+        "negated": true,
+        "violated_by": 0.01325
+       },
+       {
+        "word": "copies",
+        "negated": true,
+        "violated_by": 0.01225
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 35,
+      "most_decisive": [
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.074
+       },
+       {
+        "word": "makes",
+        "negated": true,
+        "violated_by": 0.0485
+       },
+       {
+        "word": "interesting",
+        "negated": true,
+        "violated_by": 0.0335
+       },
+       {
+        "word": "christ",
+        "negated": true,
+        "violated_by": 0.023
+       },
+       {
+        "word": "deleted",
+        "negated": true,
+        "violated_by": 0.02025
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 4,
+      "most_decisive": [
+       {
+        "word": "example",
+        "negated": true,
+        "violated_by": 0.00275
+       },
+       {
+        "word": "hand",
+        "negated": true,
+        "violated_by": 0.001
+       },
+       {
+        "word": "money",
+        "negated": true,
+        "violated_by": 0.001
+       },
+       {
+        "word": "fast",
+        "negated": true,
+        "violated_by": 0.00075
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 178,
+  "votes_for": "same",
+  "rank": 2,
+  "fire_rate_same": 0.5885,
+  "fire_rate_different": 0.554,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 27,
+      "most_decisive": [
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0685
+       },
+       {
+        "word": "finally",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "lack",
+        "negated": true,
+        "violated_by": 0.01825
+       },
+       {
+        "word": "reality",
+        "negated": true,
+        "violated_by": 0.01375
+       },
+       {
+        "word": "christianity",
+        "negated": true,
+        "violated_by": 0.0135
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 27,
+      "most_decisive": [
+       {
+        "word": "sorry",
+        "negated": true,
+        "violated_by": 0.046
+       },
+       {
+        "word": "important",
+        "negated": true,
+        "violated_by": 0.0385
+       },
+       {
+        "word": "subject",
+        "negated": true,
+        "violated_by": 0.03025
+       },
+       {
+        "word": "christian",
+        "negated": true,
+        "violated_by": 0.03025
+       },
+       {
+        "word": "phone",
+        "negated": true,
+        "violated_by": 0.027
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1,
+      "most_decisive": [
+       {
+        "word": "getting",
+        "negated": true,
+        "violated_by": 0.00275
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 695,
+  "votes_for": "different",
+  "rank": 1,
+  "fire_rate_same": 0.3575,
+  "fire_rate_different": 0.4895,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 14,
+      "most_decisive": [
+       {
+        "word": "stay",
+        "negated": true,
+        "violated_by": 0.02025
+       },
+       {
+        "word": "latest",
+        "negated": true,
+        "violated_by": 0.013
+       },
+       {
+        "word": "fans",
+        "negated": true,
+        "violated_by": 0.01
+       },
+       {
+        "word": "philadelphia",
+        "negated": true,
+        "violated_by": 0.009
+       },
+       {
+        "word": "vice",
+        "negated": true,
+        "violated_by": 0.00875
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 55,
+      "most_decisive": [
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.14325
+       },
+       {
+        "word": "little",
+        "negated": true,
+        "violated_by": 0.07425
+       },
+       {
+        "word": "started",
+        "negated": true,
+        "violated_by": 0.03425
+       },
+       {
+        "word": "close",
+        "negated": true,
+        "violated_by": 0.03125
+       },
+       {
+        "word": "single",
+        "negated": true,
+        "violated_by": 0.028
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1635,
+      "most_decisive": [
+       {
+        "word": "make",
+        "negated": true,
+        "violated_by": 0.02125
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       },
+       {
+        "word": "little",
+        "negated": true,
+        "violated_by": 0.0065
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 385,
+  "votes_for": "different",
+  "rank": 2,
+  "fire_rate_same": 0.3925,
+  "fire_rate_different": 0.5235,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 32,
+      "most_decisive": [
+       {
+        "word": "wrong",
+        "negated": true,
+        "violated_by": 0.05875
+       },
+       {
+        "word": "ask",
+        "negated": true,
+        "violated_by": 0.03475
+       },
+       {
+        "word": "image",
+        "negated": true,
+        "violated_by": 0.02025
+       },
+       {
+        "word": "gone",
+        "negated": true,
+        "violated_by": 0.0185
+       },
+       {
+        "word": "guy",
+        "negated": true,
+        "violated_by": 0.01825
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 28,
+      "most_decisive": [
+       {
+        "word": "hello",
+        "negated": true,
+        "violated_by": 0.02675
+       },
+       {
+        "word": "shipping",
+        "negated": true,
+        "violated_by": 0.017
+       },
+       {
+        "word": "connection",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "fairly",
+        "negated": true,
+        "violated_by": 0.01425
+       },
+       {
+        "word": "dollars",
+        "negated": true,
+        "violated_by": 0.01175
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1429,
+      "most_decisive": [
+       {
+        "word": "thanks",
+        "negated": true,
+        "violated_by": 0.01875
+       },
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "said",
+        "negated": true,
+        "violated_by": 0.01025
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ }
+]
