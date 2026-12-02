@@ -67,6 +67,17 @@ run.bat compare.py
 
 `run.bat` sets up the MSVC compiler that PyCUDA needs on Windows.
 
+## Hyperparameter Search
+
+The search (`tune.py`, seed 1) selected `s = 1.0`, `T = 300`.
+A full run with 3 seeds showed that Hierarchical is unstable
+with that setting: one seed did not learn. The same validation
+rule on all 3 seeds favours `T = 1000`, which is used for the
+main results in `results/`. This check was made after the test
+results of both runs had been seen, so both are reported.
+See `results/experiments.md`, `results_tuning/tuning.csv` and
+`results_T300/comparison/`.
+
 ## Initial Results (history only)
 
 `initial_results/` contains the code and reports from the
@@ -99,10 +110,10 @@ and come only from the code in the repository root.
 - [x] Run final Hierarchical TM experiments (3 seeds)
 - [x] Compare classification accuracy
 - [x] Visualize learned clauses
+- [x] Search over `s` and `T` on validation pairs (`tune.py`)
 
 ### Remaining Tasks
 
-- [ ] Choose `s` and `T` on validation pairs (`tune.py`)
 - [ ] Compare model interpretability
 - [ ] Complete the final report
 - [ ] Final testing and submission
