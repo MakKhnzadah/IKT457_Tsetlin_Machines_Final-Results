@@ -335,6 +335,59 @@ def fig_literals_by_block(runs, out: Path) -> None:
     plt.close(fig)
 
 
+def fig_clause_diagrams(runs, out: Path) -> None:
+    """One diagram per clause: the two strongest clauses per vote direction and model (first seed)."""
+    out.mkdir(exist_ok=True)
+    for model in MODELS:
+        if not runs[model]:
+            continue
+        run = runs[model][0]
+        for d in json.loads((run["dir"] / "clause_diagrams.json").read_text(encoding="utf-8")):
+            rows = [max(1, len(g["alternatives"])) for g in d["groups"]]
+            total = sum(rows)
+            fig, ax = plt.subplots(figsize=(12, 1.0 + 0.8 * total))
+            ax.axis("off")
+            ax.set_xlim(0, 12)
+            ax.set_ylim(total, 0)
+
+            def box(x, y, text, color, **kwargs):
+                ax.text(x, y, text, va="center", fontsize=9, color=TEXT,
+                        bbox=dict(boxstyle="round,pad=0.45", facecolor="white", edgecolor=color, linewidth=1.5), **kwargs)
+
+            def line(x0, y0, x1, y1):
+                ax.plot([x0, x1], [y0, y1], color="#b5b5b5", lw=1.2, zorder=0)
+
+            top = 0
+            for group, n in zip(d["groups"], rows):
+                middle = top + n / 2
+                line(1.0, total / 2, 3.0, middle)
+                joined = "\nOR" if len(group["alternatives"]) > 1 else ""
+                if group["alternatives"] and group["never_true_alternatives"]:
+                    joined += f"\n(+{group['never_true_alternatives']} never true)"
+                box(3.0, middle, f"{group['block']} block{joined}", TEXT2, ha="center")
+                if not group["alternatives"]:
+                    line(3.0, middle, 4.6, middle)
+                    box(4.6, middle, "always TRUE", TEXT2, ha="left")
+                for i, a in enumerate(group["alternatives"]):
+                    y = top + i + 0.5
+                    line(3.0, middle, 4.6, y)
+                    words = ", ".join(("NOT " if w["negated"] else "") + f"{w['word']} ({100 * w['violated_by']:.0f}%)"
+                                      for w in a["most_decisive"])
+                    text = f"{a['required']} required and {a['forbidden']} forbidden words"
+                    box(4.6, y, text + (f"\n{words}" if words else " (always TRUE)"), COLOR[model], ha="left")
+                top += n
+            box(1.0, total / 2, f"Clause {d['clause']}\nAND", COLOR[model], ha="center")
+            fig.suptitle(f"{LABEL[model]}, seed {run['seed']}: clause {d['clause']} votes '{d['votes_for']} category'. "
+                         f"True for {100 * d['fire_rate_same']:.1f}% of same and "
+                         f"{100 * d['fire_rate_different']:.1f}% of different validation pairs",
+                         fontsize=10.5, fontweight="bold", x=0.02, ha="left")
+            fig.text(0.02, 0.02, "Words shown: those that most often make the conjunction false "
+                     "(share of validation pairs that violate the literal).", fontsize=8.5, color=TEXT2)
+            fig.subplots_adjust(left=0.02, right=0.99, top=1 - 0.45 / fig.get_figheight(), bottom=0.35 / fig.get_figheight())
+            fig.savefig(out / f"{model}_{d['votes_for']}_{d['rank']}.png")
+            plt.close(fig)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path, default=Path("results"))
@@ -375,6 +428,7 @@ def main() -> None:
     fig_discrimination(runs, figures)
     fig_top_words(runs, figures)
     fig_literals_by_block(runs, figures)
+    fig_clause_diagrams(runs, figures / "clauses")
     print(f"Written to {out}")
 
 

@@ -1,0 +1,482 @@
+[
+ {
+  "clause": 288,
+  "votes_for": "same",
+  "rank": 1,
+  "fire_rate_same": 0.5125,
+  "fire_rate_different": 0.4685,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 56,
+      "most_decisive": [
+       {
+        "word": "death",
+        "negated": true,
+        "violated_by": 0.03325
+       },
+       {
+        "word": "force",
+        "negated": true,
+        "violated_by": 0.02575
+       },
+       {
+        "word": "bible",
+        "negated": true,
+        "violated_by": 0.023
+       },
+       {
+        "word": "view",
+        "negated": true,
+        "violated_by": 0.02175
+       },
+       {
+        "word": "population",
+        "negated": true,
+        "violated_by": 0.02075
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 41,
+      "most_decisive": [
+       {
+        "word": "things",
+        "negated": true,
+        "violated_by": 0.08275
+       },
+       {
+        "word": "agree",
+        "negated": true,
+        "violated_by": 0.03825
+       },
+       {
+        "word": "rights",
+        "negated": true,
+        "violated_by": 0.02525
+       },
+       {
+        "word": "willing",
+        "negated": true,
+        "violated_by": 0.02375
+       },
+       {
+        "word": "faith",
+        "negated": true,
+        "violated_by": 0.02
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 77,
+      "most_decisive": [
+       {
+        "word": "having",
+        "negated": true,
+        "violated_by": 0.008
+       },
+       {
+        "word": "probably",
+        "negated": true,
+        "violated_by": 0.00575
+       },
+       {
+        "word": "thing",
+        "negated": true,
+        "violated_by": 0.00525
+       },
+       {
+        "word": "man",
+        "negated": true,
+        "violated_by": 0.00275
+       },
+       {
+        "word": "different",
+        "negated": true,
+        "violated_by": 0.00225
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 912,
+  "votes_for": "same",
+  "rank": 2,
+  "fire_rate_same": 0.521,
+  "fire_rate_different": 0.482,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 36,
+      "most_decisive": [
+       {
+        "word": "copy",
+        "negated": true,
+        "violated_by": 0.02525
+       },
+       {
+        "word": "guns",
+        "negated": true,
+        "violated_by": 0.019
+       },
+       {
+        "word": "acts",
+        "negated": true,
+        "violated_by": 0.01725
+       },
+       {
+        "word": "cheap",
+        "negated": true,
+        "violated_by": 0.01725
+       },
+       {
+        "word": "illegal",
+        "negated": true,
+        "violated_by": 0.01475
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 54,
+      "most_decisive": [
+       {
+        "word": "order",
+        "negated": true,
+        "violated_by": 0.05025
+       },
+       {
+        "word": "price",
+        "negated": true,
+        "violated_by": 0.036
+       },
+       {
+        "word": "hey",
+        "negated": true,
+        "violated_by": 0.022
+       },
+       {
+        "word": "population",
+        "negated": true,
+        "violated_by": 0.02075
+       },
+       {
+        "word": "date",
+        "negated": true,
+        "violated_by": 0.01925
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 45,
+      "most_decisive": [
+       {
+        "word": "lot",
+        "negated": true,
+        "violated_by": 0.00725
+       },
+       {
+        "word": "com",
+        "negated": true,
+        "violated_by": 0.00425
+       },
+       {
+        "word": "access",
+        "negated": true,
+        "violated_by": 0.0025
+       },
+       {
+        "word": "change",
+        "negated": true,
+        "violated_by": 0.00225
+       },
+       {
+        "word": "type",
+        "negated": true,
+        "violated_by": 0.00225
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 151,
+  "votes_for": "different",
+  "rank": 1,
+  "fire_rate_same": 0.345,
+  "fire_rate_different": 0.4775,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 45,
+      "most_decisive": [
+       {
+        "word": "edu",
+        "negated": true,
+        "violated_by": 0.091
+       },
+       {
+        "word": "video",
+        "negated": true,
+        "violated_by": 0.02225
+       },
+       {
+        "word": "laws",
+        "negated": true,
+        "violated_by": 0.02075
+       },
+       {
+        "word": "easily",
+        "negated": true,
+        "violated_by": 0.0205
+       },
+       {
+        "word": "canada",
+        "negated": true,
+        "violated_by": 0.01475
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 31,
+      "most_decisive": [
+       {
+        "word": "home",
+        "negated": true,
+        "violated_by": 0.0465
+       },
+       {
+        "word": "lots",
+        "negated": true,
+        "violated_by": 0.0175
+       },
+       {
+        "word": "facts",
+        "negated": true,
+        "violated_by": 0.0155
+       },
+       {
+        "word": "accepted",
+        "negated": true,
+        "violated_by": 0.015
+       },
+       {
+        "word": "sunday",
+        "negated": true,
+        "violated_by": 0.01425
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1811,
+      "most_decisive": [
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "edu",
+        "negated": true,
+        "violated_by": 0.01125
+       },
+       {
+        "word": "question",
+        "negated": true,
+        "violated_by": 0.00725
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ },
+ {
+  "clause": 665,
+  "votes_for": "different",
+  "rank": 2,
+  "fire_rate_same": 0.39,
+  "fire_rate_different": 0.5215,
+  "groups": [
+   {
+    "block": "A",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 24,
+      "most_decisive": [
+       {
+        "word": "won",
+        "negated": true,
+        "violated_by": 0.04375
+       },
+       {
+        "word": "drive",
+        "negated": true,
+        "violated_by": 0.03925
+       },
+       {
+        "word": "win",
+        "negated": true,
+        "violated_by": 0.02675
+       },
+       {
+        "word": "buying",
+        "negated": true,
+        "violated_by": 0.01925
+       },
+       {
+        "word": "color",
+        "negated": true,
+        "violated_by": 0.01875
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "B",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 38,
+      "most_decisive": [
+       {
+        "word": "books",
+        "negated": true,
+        "violated_by": 0.02325
+       },
+       {
+        "word": "actions",
+        "negated": true,
+        "violated_by": 0.0215
+       },
+       {
+        "word": "fit",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "direct",
+        "negated": true,
+        "violated_by": 0.02
+       },
+       {
+        "word": "jews",
+        "negated": true,
+        "violated_by": 0.01825
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   },
+   {
+    "block": "shared",
+    "alternatives": [
+     {
+      "required": 0,
+      "forbidden": 1527,
+      "most_decisive": [
+       {
+        "word": "god",
+        "negated": true,
+        "violated_by": 0.0145
+       },
+       {
+        "word": "windows",
+        "negated": true,
+        "violated_by": 0.014
+       },
+       {
+        "word": "point",
+        "negated": true,
+        "violated_by": 0.00925
+       },
+       {
+        "word": "sale",
+        "negated": true,
+        "violated_by": 0.00675
+       },
+       {
+        "word": "car",
+        "negated": true,
+        "violated_by": 0.00625
+       }
+      ]
+     }
+    ],
+    "never_true_alternatives": 0
+   }
+  ]
+ }
+]

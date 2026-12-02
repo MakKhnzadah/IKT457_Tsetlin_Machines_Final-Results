@@ -130,6 +130,7 @@ class ClauseExtractor:
         self.leaf_observed = np.zeros((self.n_clauses, self.n_leaves), dtype=bool)
         self.clause_observed = np.zeros(self.n_clauses, dtype=bool)
         validation_truth = []
+        feature_sum = 0
         # Training and validation pairs only: the test set is never used to shape the clause analysis.
         for split in (dataset.train, dataset.validation):
             for _, X, _ in split.batches(1000):
@@ -139,7 +140,9 @@ class ClauseExtractor:
                 self.clause_observed |= clauses.any(axis=0)
                 if split is dataset.validation:
                     validation_truth.append(clauses)
+                    feature_sum = feature_sum + X.sum(axis=0)
         self.validation_truth = np.concatenate(validation_truth)
+        self.feature_rate = feature_sum / len(dataset.validation)  # share of validation pairs with the feature
 
     def _classify(self) -> None:
         groups = (self.n_clauses, -1, self.alternatives)
@@ -214,6 +217,34 @@ class ClauseExtractor:
             groups.append(f"[{block}: " + " OR ".join(f"({conjunction(leaf)})" for leaf in shown) + note + "]")
         return " AND ".join(groups)
 
+    def diagram(self, clause: int, shown: int = 5) -> list[dict]:
+        """Structure of one clause for drawing: one entry per block, each with its OR-alternatives.
+
+        Clauses can have thousands of literals, so each alternative lists its literal counts and the
+        literals that are violated by most validation pairs, i.e. those that most often stop the clause.
+        """
+        groups = []
+        for b, block in enumerate(self.blocks):
+            leaves = range(self.n_leaves) if self.config.model == "vanilla" else (
+                range(b * self.alternatives, (b + 1) * self.alternatives))
+            alternatives = []
+            for leaf in leaves:
+                if not self.effective[clause, leaf]:
+                    continue
+                included = np.flatnonzero(self.literals[clause, leaf])
+                features = self.feature_of[leaf, included]
+                included, features = included[features // self.V == b], features[features // self.V == b]
+                negated = included >= self.half
+                violated = np.where(negated, self.feature_rate[features], 1 - self.feature_rate[features])
+                alternatives.append({
+                    "required": int((~negated).sum()), "forbidden": int(negated.sum()),
+                    "most_decisive": [{"word": self.feature_name(features[i])[1], "negated": bool(negated[i]),
+                                       "violated_by": float(violated[i])} for i in np.argsort(-violated)[:shown]],
+                })
+            groups.append({"block": block, "alternatives": alternatives,
+                           "never_true_alternatives": len(leaves) - len(alternatives)})
+        return groups
+
     # ----- statistics -----
     def effective_counts(self) -> tuple[np.ndarray, np.ndarray]:
         positive = (self.leaf_pos * self.effective).sum(axis=1)
@@ -280,6 +311,15 @@ class ClauseExtractor:
                 lines.append(f"    {self.describe(c)}")
             lines.append("")
         (out_dir / "clauses_top.txt").write_text("\n".join(lines), encoding="utf-8")
+
+        # ---- strongest clauses for the diagrams in compare.py ----
+        diagrams = []
+        for sign, vote in ((1, "same"), (-1, "different")):
+            ranked = [c for c in np.argsort(-discrimination) if polarity[c] == sign and active[c]][:2]
+            diagrams += [{"clause": int(c), "votes_for": vote, "rank": rank,
+                          "fire_rate_same": float(fire_same[c]), "fire_rate_different": float(fire_diff[c]),
+                          "groups": self.diagram(int(c))} for rank, c in enumerate(ranked, 1)]
+        (out_dir / "clause_diagrams.json").write_text(json.dumps(diagrams, indent=1), encoding="utf-8")
 
         # ---- word importance (CSV): discrimination of the clauses an effective literal appears in ----
         importance: dict[tuple[str, str, str], list[float]] = {}
