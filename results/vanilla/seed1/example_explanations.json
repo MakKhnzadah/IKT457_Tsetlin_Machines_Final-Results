@@ -1,0 +1,116 @@
+[
+ {
+  "test_pair": 0,
+  "case": "correct same",
+  "target": 1,
+  "prediction": 1,
+  "score": 98.0,
+  "threshold": 49.0,
+  "supporting_clauses": [
+   {
+    "clause": 740,
+    "discrimination": 0.040000000000000036,
+    "expression": "NOT{A:abuse, A:began, A:beginning, A:civil, A:copies, A:depth, A:digital, A:escape, ...(+62)}"
+   },
+   {
+    "clause": 178,
+    "discrimination": 0.034499999999999975,
+    "expression": "NOT{A:activities, A:agents, A:appear, A:blame, A:boards, A:catholic, A:christianity, A:closely, ...(+47)}"
+   },
+   {
+    "clause": 780,
+    "discrimination": 0.03300000000000003,
+    "expression": "NOT{A:abuse, A:articles, A:clearly, A:conflict, A:driver, A:frame, A:granted, A:israeli, ...(+44)}"
+   },
+   {
+    "clause": 774,
+    "discrimination": 0.031000000000000028,
+    "expression": "NOT{A:alive, A:dangerous, A:extent, A:faq, A:lived, A:meant, A:modem, A:opposed, ...(+42)}"
+   },
+   {
+    "clause": 242,
+    "discrimination": 0.02849999999999997,
+    "expression": "NOT{A:allowing, A:appeared, A:approach, A:background, A:break, A:chip, A:clear, A:comp, ...(+42)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 1,
+  "case": "correct different",
+  "target": 0,
+  "prediction": 0,
+  "score": -5.0,
+  "threshold": 49.0,
+  "supporting_clauses": [
+   {
+    "clause": 695,
+    "discrimination": 0.132,
+    "expression": "NOT{A:assumption, A:chris, A:communication, A:factor, A:fans, A:foot, A:improve, A:latest, ...(+1696)}"
+   },
+   {
+    "clause": 385,
+    "discrimination": 0.13099999999999995,
+    "expression": "NOT{A:anonymous, A:ask, A:aspects, A:audio, A:automatically, A:brother, A:crap, A:directory, ...(+1481)}"
+   },
+   {
+    "clause": 515,
+    "discrimination": 0.129,
+    "expression": "NOT{A:angeles, A:armenia, A:band, A:bay, A:brother, A:canada, A:carried, A:chris, ...(+1784)}"
+   },
+   {
+    "clause": 217,
+    "discrimination": 0.12899999999999995,
+    "expression": "NOT{A:accounts, A:addresses, A:armed, A:arms, A:ball, A:brown, A:caused, A:coming, ...(+1516)}"
+   },
+   {
+    "clause": 799,
+    "discrimination": 0.1285,
+    "expression": "NOT{A:agencies, A:brother, A:citizen, A:colors, A:configuration, A:connection, A:contain, A:contents, ...(+1556)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 3,
+  "case": "false same",
+  "target": 0,
+  "prediction": 1,
+  "score": 69.0,
+  "threshold": 49.0,
+  "supporting_clauses": [
+   {
+    "clause": 178,
+    "discrimination": 0.034499999999999975,
+    "expression": "NOT{A:activities, A:agents, A:appear, A:blame, A:boards, A:catholic, A:christianity, A:closely, ...(+47)}"
+   },
+   {
+    "clause": 780,
+    "discrimination": 0.03300000000000003,
+    "expression": "NOT{A:abuse, A:articles, A:clearly, A:conflict, A:driver, A:frame, A:granted, A:israeli, ...(+44)}"
+   },
+   {
+    "clause": 336,
+    "discrimination": 0.03200000000000003,
+    "expression": "NOT{A:appear, A:applies, A:arm, A:attention, A:break, A:circumstances, A:dangerous, A:ended, ...(+134)}"
+   },
+   {
+    "clause": 416,
+    "discrimination": 0.02849999999999997,
+    "expression": "NOT{A:applies, A:arab, A:baseball, A:billion, A:california, A:career, A:central, A:claiming, ...(+119)}"
+   },
+   {
+    "clause": 798,
+    "discrimination": 0.028000000000000025,
+    "expression": "NOT{A:behavior, A:bunch, A:causes, A:continue, A:dark, A:difference, A:door, A:essentially, ...(+45)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 9,
+  "case": "false different",
+  "target": 1,
+  "prediction": 0,
+  "score": 5.0,
+  "threshold": 49.0,
+  "supporting_clauses": []
+ }
+]

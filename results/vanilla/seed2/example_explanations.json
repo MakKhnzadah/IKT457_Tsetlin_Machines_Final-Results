@@ -1,0 +1,142 @@
+[
+ {
+  "test_pair": 0,
+  "case": "correct same",
+  "target": 1,
+  "prediction": 1,
+  "score": 83.0,
+  "threshold": 20.0,
+  "supporting_clauses": [
+   {
+    "clause": 372,
+    "discrimination": 0.04299999999999993,
+    "expression": "NOT{A:activities, A:arm, A:bear, A:break, A:colorado, A:connected, A:connection, A:critical, ...(+88)}"
+   },
+   {
+    "clause": 516,
+    "discrimination": 0.03950000000000009,
+    "expression": "NOT{A:activities, A:arab, A:arabs, A:argic, A:armenia, A:armenian, A:armenians, A:bikes, ...(+150)}"
+   },
+   {
+    "clause": 418,
+    "discrimination": 0.03949999999999998,
+    "expression": "NOT{A:agencies, A:atheism, A:basis, A:break, A:central, A:clock, A:constitution, A:debate, ...(+63)}"
+   },
+   {
+    "clause": 968,
+    "discrimination": 0.03949999999999998,
+    "expression": "NOT{A:activities, A:american, A:bios, A:brown, A:channel, A:circuit, A:committed, A:deny, ...(+74)}"
+   },
+   {
+    "clause": 370,
+    "discrimination": 0.038000000000000034,
+    "expression": "NOT{A:absolutely, A:activities, A:authorities, A:boston, A:brain, A:central, A:claimed, A:deny, ...(+71)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 5,
+  "case": "correct different",
+  "target": 0,
+  "prediction": 0,
+  "score": -33.0,
+  "threshold": 20.0,
+  "supporting_clauses": [
+   {
+    "clause": 961,
+    "discrimination": 0.14049999999999996,
+    "expression": "NOT{A:accounts, A:aspects, A:chris, A:copies, A:creating, A:depth, A:development, A:difference, ...(+1491)}"
+   },
+   {
+    "clause": 63,
+    "discrimination": 0.13499999999999995,
+    "expression": "NOT{A:adding, A:advanced, A:afraid, A:aid, A:audio, A:chris, A:collection, A:development, ...(+1725)}"
+   },
+   {
+    "clause": 539,
+    "discrimination": 0.1305,
+    "expression": "NOT{A:auto, A:begin, A:chris, A:contents, A:crap, A:dave, A:door, A:eric, ...(+1657)}"
+   },
+   {
+    "clause": 247,
+    "discrimination": 0.1305,
+    "expression": "NOT{A:adding, A:angeles, A:authors, A:capabilities, A:chapter, A:character, A:chris, A:citizen, ...(+1953)}"
+   },
+   {
+    "clause": 461,
+    "discrimination": 0.13,
+    "expression": "NOT{A:advanced, A:answered, A:armenia, A:aspects, A:bank, A:canada, A:crimes, A:culture, ...(+1885)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 1,
+  "case": "false same",
+  "target": 0,
+  "prediction": 1,
+  "score": 49.0,
+  "threshold": 20.0,
+  "supporting_clauses": [
+   {
+    "clause": 516,
+    "discrimination": 0.03950000000000009,
+    "expression": "NOT{A:activities, A:arab, A:arabs, A:argic, A:armenia, A:armenian, A:armenians, A:bikes, ...(+150)}"
+   },
+   {
+    "clause": 418,
+    "discrimination": 0.03949999999999998,
+    "expression": "NOT{A:agencies, A:atheism, A:basis, A:break, A:central, A:clock, A:constitution, A:debate, ...(+63)}"
+   },
+   {
+    "clause": 968,
+    "discrimination": 0.03949999999999998,
+    "expression": "NOT{A:activities, A:american, A:bios, A:brown, A:channel, A:circuit, A:committed, A:deny, ...(+74)}"
+   },
+   {
+    "clause": 654,
+    "discrimination": 0.03649999999999998,
+    "expression": "NOT{A:absolute, A:areas, A:armenian, A:atheist, A:author, A:cache, A:chapter, A:comments, ...(+92)}"
+   },
+   {
+    "clause": 64,
+    "discrimination": 0.034500000000000086,
+    "expression": "NOT{A:afford, A:blame, A:brian, A:christian, A:connected, A:faith, A:fields, A:freedom, ...(+48)}"
+   }
+  ]
+ },
+ {
+  "test_pair": 7,
+  "case": "false different",
+  "target": 1,
+  "prediction": 0,
+  "score": -33.0,
+  "threshold": 20.0,
+  "supporting_clauses": [
+   {
+    "clause": 461,
+    "discrimination": 0.13,
+    "expression": "NOT{A:advanced, A:answered, A:armenia, A:aspects, A:bank, A:canada, A:crimes, A:culture, ...(+1885)}"
+   },
+   {
+    "clause": 407,
+    "discrimination": 0.1295,
+    "expression": "NOT{A:agent, A:agreed, A:animals, A:associated, A:bet, A:board, A:broken, A:capable, ...(+1554)}"
+   },
+   {
+    "clause": 665,
+    "discrimination": 0.128,
+    "expression": "NOT{A:actions, A:active, A:asked, A:automatically, A:bar, A:cover, A:discuss, A:division, ...(+1837)}"
+   },
+   {
+    "clause": 735,
+    "discrimination": 0.128,
+    "expression": "NOT{A:answered, A:bush, A:closer, A:concerned, A:coverage, A:decision, A:define, A:determined, ...(+1767)}"
+   },
+   {
+    "clause": 391,
+    "discrimination": 0.1275,
+    "expression": "NOT{A:active, A:audio, A:band, A:bought, A:chicago, A:defense, A:drop, A:eric, ...(+1790)}"
+   }
+  ]
+ }
+]

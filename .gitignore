@@ -46,3 +46,7 @@ scikit_learn_data/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Experiment artefacts that are large or machine specific
+results/**/clauses.json
+results/**/run_log.txt

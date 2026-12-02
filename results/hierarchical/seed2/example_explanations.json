@@ -1,0 +1,142 @@
+[
+ {
+  "test_pair": 0,
+  "case": "correct same",
+  "target": 1,
+  "prediction": 1,
+  "score": 300.0,
+  "threshold": -164.0,
+  "supporting_clauses": [
+   {
+    "clause": 58,
+    "discrimination": 0.00649999999999995,
+    "expression": "[A: (NOT{A:activity, A:agents, A:aspects, A:catholic, A:central, A:church, A:claiming, A:closely, ...(+18)}) OR (NOT{A:active, A:addition, A:aspects, A:central, A:convinced, A:cup, A:dealing, A:decision, ...(+34)}) OR (NOT{A:addition, A:articles, A:beginning, A:bought, A:catholic, A:certain, A:club, A:concerning, ...(+31)})] AND [B: (NOT{B:absolute, B:adding, B:agent, B:alternative, B:approach, B:associated, B:attempts, B:band, ...(+57)}) OR (NOT{B:absolute, B:adding, B:addresses, B:agent, B:alternative, B:americans, B:anymore, B:appeared, ...(+90)}) OR (NOT{B:abuse, B:activities, B:addresses, B:aid, B:allowing, B:allows, B:anonymous, B:approach, ...(+89)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:access, shared:accident, ...(+1540)}) OR (NOT{shared:able, shared:actually, shared:article, shared:based, shared:believe, shared:better, shared:bit, shared:card, ...(+36)}) OR (NOT{shared:ability, shared:accept, shared:accurate, shared:addition, shared:address, shared:addresses, shared:admit, shared:allow, ...(+423)})]"
+   },
+   {
+    "clause": 588,
+    "discrimination": 0.006000000000000005,
+    "expression": "[A: (NOT{A:anymore, A:apple, A:background, A:believed, A:brian, A:catholic, A:come, A:committed, ...(+40)}) OR (NOT{A:apple, A:background, A:believed, A:brian, A:come, A:committed, A:conflict, A:containing, ...(+39)}) OR (NOT{A:absolute, A:addresses, A:apple, A:argic, A:background, A:believed, A:brian, A:cache, ...(+51)})] AND [B: (NOT{B:answered, B:cases, B:causes, B:commands, B:dark, B:debate, B:depth, B:desire, ...(+41)}) OR (NOT{B:algorithm, B:answered, B:anymore, B:authors, B:cache, B:cases, B:causes, B:commands, ...(+43)}) OR (NOT{B:advantage, B:answered, B:archive, B:band, B:banks, B:beliefs, B:cache, B:cases, ...(+54)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:accounts, ...(+1298)}) OR (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:according, ...(+1494)}) OR (NOT{shared:certainly, shared:comes, shared:didn, shared:end, shared:information, shared:matter, shared:mean, shared:post, ...(+3)})]"
+   },
+   {
+    "clause": 630,
+    "discrimination": -0.011499999999999955,
+    "expression": "[A: (NOT{A:americans, A:anymore, A:argue, A:cable, A:dangerous, A:ended, A:evil, A:ignorance, ...(+10)}) OR (NOT{A:activity, A:anonymous, A:anymore, A:authorities, A:benefit, A:billion, A:bought, A:colorado, ...(+22)}) OR (NOT{A:absolutely, A:afford, A:agents, A:apart, A:armenia, A:aspects, A:assume, A:circumstances, ...(+46)})] AND [B: (NOT{B:acceptable, B:afraid, B:agencies, B:alternative, B:arabs, B:authorities, B:changed, B:checked, ...(+47)}) OR (NOT{B:americans, B:angeles, B:applies, B:authorities, B:began, B:boston, B:carrying, B:causing, ...(+40)}) OR (NOT{B:aside, B:authorities, B:carried, B:claims, B:committee, B:compared, B:dealing, B:differences, ...(+23)})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1510)}) OR (NOT{shared:actually, shared:address, shared:advance, shared:ago, shared:area, shared:available, shared:believe, shared:book, ...(+42)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1765)})]"
+   },
+   {
+    "clause": 226,
+    "discrimination": -0.013500000000000068,
+    "expression": "[A: (NOT{A:absolute, A:apple, A:argic, A:background, A:believed, A:catholic, A:come, A:committed, ...(+23)}) OR (NOT{A:applies, A:background, A:believed, A:catholic, A:circumstances, A:come, A:comparison, A:contain, ...(+24)}) OR (NOT{A:apple, A:background, A:believed, A:come, A:determined, A:effectively, A:exchange, A:extent, ...(+15)})] AND [B: (NOT{B:agreed, B:answered, B:anybody, B:archive, B:carried, B:cases, B:commands, B:complex, ...(+67)}) OR (NOT{B:answered, B:anybody, B:archive, B:arms, B:cache, B:carried, B:cases, B:causes, ...(+62)}) OR (NOT{B:agencies, B:announced, B:answered, B:anybody, B:beliefs, B:carried, B:cases, B:causes, ...(+55)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:according, ...(+1570)}) OR (NOT{shared:act, shared:add, shared:air, shared:answer, shared:ask, shared:asked, shared:assuming, shared:attempt, ...(+98)}) OR (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:account, ...(+1652)})]"
+   },
+   {
+    "clause": 694,
+    "discrimination": -0.015999999999999903,
+    "expression": "[A: (NOT{A:added, A:afford, A:agencies, A:allowing, A:apart, A:applied, A:art, A:away, ...(+46)}) OR (NOT{A:adding, A:agent, A:articles, A:author, A:authors, A:button, A:capability, A:carried, ...(+70)}) OR (NOT{A:according, A:afford, A:afraid, A:agents, A:art, A:bar, A:brain, A:causing, ...(+47)})] AND [B: (NOT{B:acts, B:arabs, B:boston, B:capability, B:century, B:conference, B:dealing, B:died, ...(+31)}) OR (NOT{B:addresses, B:agencies, B:agreed, B:americans, B:approach, B:arabs, B:arm, B:aspects, ...(+75)}) OR (NOT{B:acts, B:addresses, B:allowing, B:angeles, B:anonymous, B:arm, B:aspects, B:authors, ...(+61)})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1742)}) OR (NOT{shared:able, shared:actually, shared:ago, shared:american, shared:appreciate, shared:appreciated, shared:based, shared:best, ...(+52)}) OR (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:access, ...(+1889)})]"
+   }
+  ]
+ },
+ {
+  "test_pair": 26,
+  "case": "correct different",
+  "target": 0,
+  "prediction": 0,
+  "score": -2498.0,
+  "threshold": -164.0,
+  "supporting_clauses": [
+   {
+    "clause": 545,
+    "discrimination": 0.1965,
+    "expression": "[A: (NOT{A:argue, A:claiming, A:occur}) OR (NOT{A:afraid, A:animals, A:aspects, A:intended, A:occur}) OR (NOT{A:abuse, A:argue, A:escrow, A:hour, A:launch, A:paid, A:picture})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1939)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1775)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1925)})]"
+   },
+   {
+    "clause": 439,
+    "discrimination": 0.1935,
+    "expression": "[shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1816)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1870)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1963)})]"
+   },
+   {
+    "clause": 471,
+    "discrimination": 0.19100000000000006,
+    "expression": "[A: (NOT{A:occur, A:paid, A:picture, A:sides}) OR (NOT{A:agents, A:claiming, A:effectively, A:link, A:objects, A:occur, A:paid, A:protected}) OR (NOT{A:argue, A:effectively, A:introduction, A:link, A:noted, A:sides})] AND [B: (NOT{B:generated, B:leaders, B:nations, B:society}) OR (NOT{B:association, B:assumption, B:authors, B:berkeley, B:block, B:connected, B:develop, B:effectively, ...(+22)}) OR (NOT{B:authors, B:generated, B:leaders})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1934)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1786)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1963)})]"
+   },
+   {
+    "clause": 609,
+    "discrimination": 0.19100000000000006,
+    "expression": "[A: (NOT{A:collection, A:escrow, A:fear, A:hour, A:reasons}) OR (NOT{A:application, A:fear, A:tend}) OR (NOT{A:brother, A:carried, A:claiming, A:closer, A:determined, A:escrow, A:forth, A:inside, ...(+13)})] AND [B: (NOT{B:internal, B:nations}) OR (NOT{B:authors, B:berkeley, B:block, B:closer, B:desktop, B:document, B:environment, B:generated, ...(+11)}) OR (NOT{B:generated, B:leaders, B:organizations, B:typically})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1957)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1960)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1761)})]"
+   },
+   {
+    "clause": 7,
+    "discrimination": 0.19000000000000006,
+    "expression": "[B: (NOT{B:activity, B:content, B:contents, B:document, B:effectively, B:electronic, B:feature, B:harm, ...(+12)}) OR (NOT{B:necessary}) OR (NOT{B:dollars, B:leaders, B:treated})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:accepted, shared:accident, ...(+1570)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1897)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1926)})]"
+   }
+  ]
+ },
+ {
+  "test_pair": 1,
+  "case": "false same",
+  "target": 0,
+  "prediction": 1,
+  "score": 153.0,
+  "threshold": -164.0,
+  "supporting_clauses": [
+   {
+    "clause": 58,
+    "discrimination": 0.00649999999999995,
+    "expression": "[A: (NOT{A:activity, A:agents, A:aspects, A:catholic, A:central, A:church, A:claiming, A:closely, ...(+18)}) OR (NOT{A:active, A:addition, A:aspects, A:central, A:convinced, A:cup, A:dealing, A:decision, ...(+34)}) OR (NOT{A:addition, A:articles, A:beginning, A:bought, A:catholic, A:certain, A:club, A:concerning, ...(+31)})] AND [B: (NOT{B:absolute, B:adding, B:agent, B:alternative, B:approach, B:associated, B:attempts, B:band, ...(+57)}) OR (NOT{B:absolute, B:adding, B:addresses, B:agent, B:alternative, B:americans, B:anymore, B:appeared, ...(+90)}) OR (NOT{B:abuse, B:activities, B:addresses, B:aid, B:allowing, B:allows, B:anonymous, B:approach, ...(+89)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:access, shared:accident, ...(+1540)}) OR (NOT{shared:able, shared:actually, shared:article, shared:based, shared:believe, shared:better, shared:bit, shared:card, ...(+36)}) OR (NOT{shared:ability, shared:accept, shared:accurate, shared:addition, shared:address, shared:addresses, shared:admit, shared:allow, ...(+423)})]"
+   },
+   {
+    "clause": 588,
+    "discrimination": 0.006000000000000005,
+    "expression": "[A: (NOT{A:anymore, A:apple, A:background, A:believed, A:brian, A:catholic, A:come, A:committed, ...(+40)}) OR (NOT{A:apple, A:background, A:believed, A:brian, A:come, A:committed, A:conflict, A:containing, ...(+39)}) OR (NOT{A:absolute, A:addresses, A:apple, A:argic, A:background, A:believed, A:brian, A:cache, ...(+51)})] AND [B: (NOT{B:answered, B:cases, B:causes, B:commands, B:dark, B:debate, B:depth, B:desire, ...(+41)}) OR (NOT{B:algorithm, B:answered, B:anymore, B:authors, B:cache, B:cases, B:causes, B:commands, ...(+43)}) OR (NOT{B:advantage, B:answered, B:archive, B:band, B:banks, B:beliefs, B:cache, B:cases, ...(+54)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:accounts, ...(+1298)}) OR (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:according, ...(+1494)}) OR (NOT{shared:certainly, shared:comes, shared:didn, shared:end, shared:information, shared:matter, shared:mean, shared:post, ...(+3)})]"
+   },
+   {
+    "clause": 90,
+    "discrimination": 0.0010000000000000009,
+    "expression": "[A: (NOT{A:abuse, A:accepted, A:additional, A:agent, A:agents, A:alive, A:anonymous, A:anymore, ...(+81)}) OR (NOT{A:abuse, A:activities, A:afford, A:agencies, A:agents, A:americans, A:andrew, A:argic, ...(+84)}) OR (NOT{A:acceptable, A:agencies, A:agent, A:agents, A:algorithm, A:americans, A:apart, A:arabs, ...(+101)})] AND [B: (NOT{B:approach, B:arab, B:arm, B:aspects, B:backup, B:closely, B:colors, B:committee, ...(+69)}) OR (NOT{B:abuse, B:addresses, B:administration, B:allowing, B:anymore, B:argic, B:argue, B:attempt, ...(+72)}) OR (NOT{B:administration, B:agencies, B:agency, B:allowing, B:announced, B:arabs, B:assumption, B:attack, ...(+72)})] AND [shared: (NOT{shared:accept, shared:accepted, shared:access, shared:according, shared:accurate, shared:actually, shared:addition, shared:address, ...(+437)}) OR (NOT{shared:address, shared:agree, shared:angeles, shared:application, shared:appreciated, shared:april, shared:area, shared:article, ...(+144)}) OR (NOT{shared:actually, shared:ago, shared:agree, shared:alt, shared:april, shared:area, shared:article, shared:asking, ...(+107)})]"
+   },
+   {
+    "clause": 630,
+    "discrimination": -0.011499999999999955,
+    "expression": "[A: (NOT{A:americans, A:anymore, A:argue, A:cable, A:dangerous, A:ended, A:evil, A:ignorance, ...(+10)}) OR (NOT{A:activity, A:anonymous, A:anymore, A:authorities, A:benefit, A:billion, A:bought, A:colorado, ...(+22)}) OR (NOT{A:absolutely, A:afford, A:agents, A:apart, A:armenia, A:aspects, A:assume, A:circumstances, ...(+46)})] AND [B: (NOT{B:acceptable, B:afraid, B:agencies, B:alternative, B:arabs, B:authorities, B:changed, B:checked, ...(+47)}) OR (NOT{B:americans, B:angeles, B:applies, B:authorities, B:began, B:boston, B:carrying, B:causing, ...(+40)}) OR (NOT{B:aside, B:authorities, B:carried, B:claims, B:committee, B:compared, B:dealing, B:differences, ...(+23)})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1510)}) OR (NOT{shared:actually, shared:address, shared:advance, shared:ago, shared:area, shared:available, shared:believe, shared:book, ...(+42)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1765)})]"
+   },
+   {
+    "clause": 226,
+    "discrimination": -0.013500000000000068,
+    "expression": "[A: (NOT{A:absolute, A:apple, A:argic, A:background, A:believed, A:catholic, A:come, A:committed, ...(+23)}) OR (NOT{A:applies, A:background, A:believed, A:catholic, A:circumstances, A:come, A:comparison, A:contain, ...(+24)}) OR (NOT{A:apple, A:background, A:believed, A:come, A:determined, A:effectively, A:exchange, A:extent, ...(+15)})] AND [B: (NOT{B:agreed, B:answered, B:anybody, B:archive, B:carried, B:cases, B:commands, B:complex, ...(+67)}) OR (NOT{B:answered, B:anybody, B:archive, B:arms, B:cache, B:carried, B:cases, B:causes, ...(+62)}) OR (NOT{B:agencies, B:announced, B:answered, B:anybody, B:beliefs, B:carried, B:cases, B:causes, ...(+55)})] AND [shared: (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:according, ...(+1570)}) OR (NOT{shared:act, shared:add, shared:air, shared:answer, shared:ask, shared:asked, shared:assuming, shared:attempt, ...(+98)}) OR (NOT{shared:ability, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, shared:account, ...(+1652)})]"
+   }
+  ]
+ },
+ {
+  "test_pair": 4,
+  "case": "false different",
+  "target": 1,
+  "prediction": 0,
+  "score": -528.0,
+  "threshold": -164.0,
+  "supporting_clauses": [
+   {
+    "clause": 545,
+    "discrimination": 0.1965,
+    "expression": "[A: (NOT{A:argue, A:claiming, A:occur}) OR (NOT{A:afraid, A:animals, A:aspects, A:intended, A:occur}) OR (NOT{A:abuse, A:argue, A:escrow, A:hour, A:launch, A:paid, A:picture})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1939)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1775)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1925)})]"
+   },
+   {
+    "clause": 439,
+    "discrimination": 0.1935,
+    "expression": "[shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1816)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1870)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1963)})]"
+   },
+   {
+    "clause": 471,
+    "discrimination": 0.19100000000000006,
+    "expression": "[A: (NOT{A:occur, A:paid, A:picture, A:sides}) OR (NOT{A:agents, A:claiming, A:effectively, A:link, A:objects, A:occur, A:paid, A:protected}) OR (NOT{A:argue, A:effectively, A:introduction, A:link, A:noted, A:sides})] AND [B: (NOT{B:generated, B:leaders, B:nations, B:society}) OR (NOT{B:association, B:assumption, B:authors, B:berkeley, B:block, B:connected, B:develop, B:effectively, ...(+22)}) OR (NOT{B:authors, B:generated, B:leaders})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1934)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1786)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1963)})]"
+   },
+   {
+    "clause": 609,
+    "discrimination": 0.19100000000000006,
+    "expression": "[A: (NOT{A:collection, A:escrow, A:fear, A:hour, A:reasons}) OR (NOT{A:application, A:fear, A:tend}) OR (NOT{A:brother, A:carried, A:claiming, A:closer, A:determined, A:escrow, A:forth, A:inside, ...(+13)})] AND [B: (NOT{B:internal, B:nations}) OR (NOT{B:authors, B:berkeley, B:block, B:closer, B:desktop, B:document, B:environment, B:generated, ...(+11)}) OR (NOT{B:generated, B:leaders, B:organizations, B:typically})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1957)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1960)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1761)})]"
+   },
+   {
+    "clause": 7,
+    "discrimination": 0.19000000000000006,
+    "expression": "[B: (NOT{B:activity, B:content, B:contents, B:document, B:effectively, B:electronic, B:feature, B:harm, ...(+12)}) OR (NOT{B:necessary}) OR (NOT{B:dollars, B:leaders, B:treated})] AND [shared: (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:accepted, shared:accident, ...(+1570)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1897)}) OR (NOT{shared:ability, shared:able, shared:absolute, shared:absolutely, shared:abuse, shared:accept, shared:acceptable, shared:accepted, ...(+1926)})]"
+   }
+  ]
+ }
+]
