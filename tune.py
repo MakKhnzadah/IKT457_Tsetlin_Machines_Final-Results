@@ -1,15 +1,3 @@
-"""Choose s and T on the validation pairs. The test pairs are never scored here.
-
-    run.bat tune.py                                  (full grid, both models, seed 1)
-    run.bat tune.py --s 1 2 --T 300 1000             (smaller grid)
-
-All other settings come from config.json. Both models get the same s and T, so that they stay comparable.
-Selection rule, fixed in advance: the highest validation accuracy averaged over the last 5 epochs and over
-both models. The average is used because the best single epoch is partly luck when the accuracy fluctuates.
-
-Every finished run is added to results_tuning/tuning.csv at once. If the search is interrupted, start it
-again with the same command: finished runs are skipped.
-"""
 from __future__ import annotations
 
 import argparse

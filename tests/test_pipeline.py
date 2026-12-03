@@ -1,7 +1,3 @@
-"""Tests for the shared pipeline. They train nothing, but PyCUDA and the TM package must be installed.
-
-    .venv\\Scripts\\python.exe -m unittest discover -s tests -v
-"""
 from __future__ import annotations
 
 import inspect

@@ -58,14 +58,39 @@ Machines using the 20 Newsgroups dataset.
 | `compare.py` | Comparison tables and figures |
 | `tests/` | Unit tests |
 
-```
-python -m venv .venv
+## How to Run
+
+The training scripts require a CUDA-capable system with the CUDA Toolkit and PyCUDA installed.
+On Windows, install Visual Studio Build Tools with the C++ build tools; `run.bat` sets up the
+MSVC compiler required by PyCUDA.
+
+From a Windows command prompt in the project directory, create the environment and install
+dependencies:
+
+```bat
+py -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Train both models with seeds 1, 2 and 3, then generate comparison tables and figures:
+
+```bat
 run.bat train.py
 run.bat compare.py
 ```
 
-`run.bat` sets up the MSVC compiler that PyCUDA needs on Windows.
+To train one model or run the optional hyperparameter search:
+
+```bat
+run.bat train.py --model vanilla --seeds 1
+run.bat tune.py
+```
+
+Results are written to `results/`. To run the pipeline tests:
+
+```bat
+.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
 
 ## Hyperparameter Search
 

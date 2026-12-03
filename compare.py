@@ -1,7 +1,3 @@
-"""Compare Vanilla and Hierarchical TM runs: accuracy, clause statistics, and figures.
-
-    .venv\\Scripts\\python.exe compare.py            (reads results/, writes results/comparison/)
-"""
 from __future__ import annotations
 
 import argparse

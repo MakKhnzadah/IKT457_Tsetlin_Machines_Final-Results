@@ -1,16 +1,3 @@
-"""Common training pipeline used for both models.
-
-Per epoch: train on all training pairs in mini-batches (shuffled with the run seed), score the
-validation pairs and choose the decision threshold on them. Every time the validation accuracy
-improves, the model is saved to model_state.pkl. The test pairs are scored once per run, after the
-last epoch, with the best-validation model. Clauses are extracted from that same model.
-
-    run.bat train.py                                 (both models, seeds 1 2 3)
-    run.bat train.py --model vanilla --seeds 1
-
-All settings are in config.json and are shared by both models; only --model differs.
-Results are written to results/<model>/seed<k>/.
-"""
 from __future__ import annotations
 
 import argparse

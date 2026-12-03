@@ -1,18 +1,3 @@
-"""Unified data preparation for the 20 Newsgroups document-pair task.
-
-Y = 1 if two documents come from the same newsgroup, Y = 0 otherwise.
-
-Pipeline (identical for every model):
-1. Load the official 20 Newsgroups train/test split with headers, footers and quotes removed
-   (the headers contain the newsgroup name and would leak the label).
-2. Hold out a random validation split from the training documents. It is used for the decision
-   threshold and for choosing the best epoch. The split does not use the newsgroup labels.
-3. Binary bag-of-words over the V most frequent words, fitted on the remaining training documents only.
-4. Drop documents with fewer than ``min_words_per_document`` vocabulary words.
-5. Draw balanced pairs inside each document split, so no document appears in two splits. This is the
-   only place where the newsgroup labels are used; afterwards only the pair label Y is kept.
-6. A pair is encoded as [words in A | words in B | words in both A and B].
-"""
 from __future__ import annotations
 
 import hashlib

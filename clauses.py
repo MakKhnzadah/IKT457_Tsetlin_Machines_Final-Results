@@ -1,28 +1,3 @@
-"""Clause extraction and interpretability statistics.
-
-train.py extracts clauses automatically. To redo it from saved models without retraining:
-    run.bat clauses.py                               (all runs in results/)
-    run.bat clauses.py --runs results/hierarchical/seed1
-
-For every clause we record which literals it includes (as words, e.g. ``shared:hockey`` or
-``NOT A:windows``), its vote polarity, and how often it fires on same- versus different-category
-validation pairs. Clause structure is read from the trained Tsetlin automata, so this works for
-both the flat (vanilla) and the hierarchical model.
-
-Clause structure: AND over groups of (OR over alternatives), where each alternative is one conjunction
-("leaf"). The vanilla model has one group with one leaf that spans the A, B and shared blocks. The
-hierarchical model has one group per block. An empty conjunction is TRUE (as in the CUDA kernel).
-
-Every clause gets exactly one status:
-* constant:   always true by its structure (every group has an empty alternative); a pure bias term.
-* impossible: can never be true for any document pair, because every alternative of some group
-              contradicts itself (e.g. A:x AND NOT A:x, or shared:x AND NOT A:x).
-* inactive:   not proven impossible, but not true for any training or validation pair.
-* active:     everything else.
-The effective literals of an active clause are those in alternatives that were true for at least one
-training or validation pair, in groups without an empty alternative. Test pairs are not used for this.
-The logic is checked against the GPU model: both must agree for every clause on every validation pair.
-"""
 from __future__ import annotations
 
 import argparse
